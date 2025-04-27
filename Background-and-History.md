@@ -1,6 +1,4 @@
-# Skyline Soaring Club Management Software
 
-## Background and History
 We had several treasurers quit because the tracking tasks were too much work for a volunteer.  Tracking which pilot flew with whom, which glider they flew, when they took off, it was a mess. Back in those days, it involved paper.  The papers would get rained on, lost, smudged.  The people recording the logs had varying levels of penmanship, varying between "did you just have a stroke" to "I've seen finger paintings with better handwriting."  Any ambiguities were left for the treasurer to interpret.  
 
 1999 We came up with an MS Excel spreadsheet for the duty officers to use.  The laptop technology wasn't that good back then, and the action of saving the excel spreadsheet to a 3.5 inch floppy drive was comical at best. The duty officer would mail a pile of checks to the treasurer, and email a copy of the excel spreadsheet directly to the treasurer.  We didn't keep a historical record of the spreadsheet or the paper duty logs. Once the flights were processed by the treasurer into QuickBooks, the logs were discarded. 
