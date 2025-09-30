@@ -1,3 +1,3 @@
-Welcome to the skylinesoaring wiki!
+Welcome to the Manage2Soar wiki!
 
-[[Background and History](https://github.com/pietbarber/skylinesoaring/wiki/Background-and-History)]
+[[Background and History](https://github.com/pietbarber/Manage2Soar/wiki/Background-and-History)]
