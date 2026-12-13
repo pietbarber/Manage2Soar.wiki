@@ -1,5 +1,27 @@
 Skyline Soaring Club is a glider club that operates out of Front Royal, Virginia.  It was founded in 1991, and currently has about 100 members. 
 
+```mermaid
+flowchart TD
+    subgraph Era1["1991–2001: Paper & Floppy Disks"]
+        A["1991: Paper Flight Sheets"] --> B["1999: Excel Logsheet on 3.5&quot; Floppies"]
+        B --> C["2001: Private Instructor Emails &amp; Paper Syllabus"]
+    end
+
+    subgraph Era2["2003–2008: Custom C &amp; Early Databases"]
+        C --> D["2003: ssclog.exe (C App + ASN.1/XML) → PostgreSQL"]
+        C --> E["2004: cgi-bin Instructor Reports &amp; Student Syllabus"]
+    end
+
+    subgraph Era3["2009–2024: Unified Operations"]
+        D --> F["2009: Automated Logsheet &amp; Instruction Portal"]
+        E --> F
+    end
+
+    subgraph Era4["2025+: Modern Rewrite"]
+        F --> G["2025: Manage2Soar (Ground-Up Rewrite)"]
+    end
+```
+
 ## 1991-2001: The Paper & Floppy Disk Era
 Managing such a club has been a challenge since the beginning. In the early days, we had several treasurers quit because burden of tracking dues and hours flown was too much work for a volunteer.  Tracking which pilot flew with whom, which glider they flew, when they took off, it was a mess. Back in those days, it involved paper.  The papers would get rained on, lost, smudged.  The people recording the logs had varying levels of penmanship, varying between "did you just have a stroke" to "I've seen finger paintings with better handwriting."  Any ambiguities were left for the treasurer to interpret.  
 
