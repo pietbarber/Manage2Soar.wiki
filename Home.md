@@ -6,7 +6,6 @@ Rather than relying on disconnected spreadsheets, paper logs, email threads, and
 
 ## Explore Manage2Soar
 
-- [Platform Overview](https://github.com/pietbarber/Manage2Soar/wiki/Platform%E2%80%90Overview) (Platform-Overview) — Discover what Manage2Soar does and how its components work together.
 - [Platform Overview](https://github.com/pietbarber/Manage2Soar/wiki/Platform-Overview) (Platform-Overview) — Discover what Manage2Soar does and how its components work together.
 
 - [[Getting Started](https://github.com/pietbarber/Manage2Soar/wiki/Home/Getting-Started)](Getting-Started) — Learn how to access and navigate the platform.
