@@ -10,6 +10,8 @@ responsible for daily flying operations.
 ## Operational Guides
 
 - [[Using the Duty Officer Logsheet]]
+- [[Duty Swaps]]
+
 
 ## Club-Specific Procedures
 
