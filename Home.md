@@ -24,6 +24,6 @@ Manage2Soar is an evolving platform, and this documentation is a living resource
 
 ## Project Resources
 
-- [[Manage2Soar Website](https://manage2soar.com/)](https://manage2soar.com)
+- [[Manage2Soar Website](https://www.manage2soar.com/)](https://www.manage2soar.com)
 - [[Source Code](https://github.com/pietbarber/Manage2Soar)](https://github.com/pietbarber/Manage2Soar)
 - [[Issue Tracker](https://github.com/pietbarber/Manage2Soar/issues)](https://github.com/pietbarber/Manage2Soar/issues)
