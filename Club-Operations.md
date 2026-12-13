@@ -14,6 +14,7 @@ responsible for daily flying operations.
 - [[Setting Your Duty Availability and Preferences]]
 - [[Reporting Maintenance Issues]]
 - [[Aircraft Meister Guide]]
+- [[Flight Training and Instruction]]
 
 
 ## Club-Specific Procedures
