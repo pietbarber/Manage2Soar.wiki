@@ -6,6 +6,21 @@ Manage2Soar provides tools for reporting maintenance discrepancies, tracking air
 
 ## 1. Start Here: What to Do When You Discover a Problem
 
+```mermaid
+flowchart TD
+    A[Discover Maintenance Issue] --> B{Is safe operation in doubt?}
+    B -- Yes --> C[Stop using equipment immediately]
+    B -- No --> D[Note discrepancy for reporting]
+    C --> E{Are flying operations underway?}
+    D --> E
+    E -- Yes --> F[Inform Duty Officer immediately]
+    E -- No --> G[Submit Maintenance Report in Manage2Soar]
+    F --> G
+    G --> H{Should aircraft be removed from service?}
+    H -- Yes --> I[Select Grounding Option & alert leadership]
+    H -- No --> J[Aircraft Meister notified for triage]
+```
+
 If you discover a maintenance issue with club aircraft or equipment:
 
 1. Stop using the equipment if its safe operation is in doubt.
