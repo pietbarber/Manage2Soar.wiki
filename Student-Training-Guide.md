@@ -77,5 +77,5 @@ Contact your club’s site administrator if you cannot sign in or cannot access 
 
 ---
 
-[!NOTE]
-*Draft editorial note: Confirm navigation labels, assessment terminology, and student-visible fields against the current application before publishing. Add screenshots and exact steps for opening the student training record, then remove this note. Links refer to planned companion pages.*
+> [!NOTE]
+> *Draft editorial note: Confirm navigation labels, assessment terminology, and student-visible fields against the current application before publishing. > Add screenshots and exact steps for opening the student training record, then remove this note. Links refer to planned companion pages.*
