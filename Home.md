@@ -13,8 +13,8 @@ Rather than relying on disconnected spreadsheets, paper logs, email threads, and
 - [[Club Operations]] — Managing a day of soaring operations.
 - [[Club Administration]] — Managing the business of running a soaring club.
 - [[System Administration]] — Installing, configuring, and maintaining Manage2Soar.
-- [[Developer Guide](https://github.com/pietbarber/Manage2Soar/wiki/Home/Developer-Guide)] — Contributing to the Manage2Soar project.
-- [[Demonstration Workbook](https://github.com/pietbarber/Manage2Soar/wiki/Home/Demonstration-Workbook)] — Explore the platform through hands-on exercises.
+- [[Developer Guide]] — Contributing to the Manage2Soar project.
+- [[Demonstration Workbook]] — Explore the platform through hands-on exercises.
 
 ## About This Documentation
 
