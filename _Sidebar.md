@@ -1,19 +1,19 @@
 **Manage2Soar Documentation**
 
-- [Home]
-- [Platform Overview]
-- [Getting Started]
+- [[Home]]
+- [[Platform Overview]]
+- [[Getting Started]]
 
 **User Guides**
 
-- [Member Guide]
-- [Club Operations]
-- [Club Administration]
+- [[Member Guide]]
+- [[Club Operations]]
+- [[Club Administration]]
 
 **Technical Documentation**
 
-- [System Administration]
-- [Developer Guide]
+- [[System Administration]]
+- [[Developer Guide]]
 
 **Explore Manage2Soar**
 
