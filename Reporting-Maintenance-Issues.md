@@ -6,7 +6,8 @@ Manage2Soar provides a maintenance reporting system that allows members to repor
 
 You do not need to be a Duty Officer, instructor, tow pilot, or aircraft meister to report a maintenance issue. Any active member can submit a report.
 
-**If you discover a maintenance issue, report it promptly. Do not assume that somebody else has already reported it.**
+> [!TIP]
+> **If you discover a maintenance issue, report it promptly. Do not assume that somebody else has already reported it.**
 
 ## 1. What Should Be Reported?
 
