@@ -12,6 +12,7 @@ responsible for daily flying operations.
 - [[Using the Duty Officer Logsheet]]
 - [[Duty Swaps and Coverage]]
 - [[Setting Your Duty Availability and Preferences]]
+- [[Reporting Maintenance Issues]]
 
 
 ## Club-Specific Procedures
