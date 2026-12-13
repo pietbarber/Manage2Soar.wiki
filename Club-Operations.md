@@ -13,6 +13,7 @@ responsible for daily flying operations.
 - [[Duty Swaps and Coverage]]
 - [[Setting Your Duty Availability and Preferences]]
 - [[Reporting Maintenance Issues]]
+- [[Aircraft Meister Guide]]
 
 
 ## Club-Specific Procedures
