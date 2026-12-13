@@ -6,15 +6,15 @@ Rather than relying on disconnected spreadsheets, paper logs, email threads, and
 
 ## Explore Manage2Soar
 
-- [Platform Overview](https://github.com/pietbarber/Manage2Soar/wiki/Platform-Overview) (Platform-Overview) — Discover what Manage2Soar does and how its components work together.
+- [Platform Overview](https://github.com/pietbarber/Manage2Soar/wiki/Platform-Overview) — Discover what Manage2Soar does and how its components work together.
 
-- [[Getting Started](https://github.com/pietbarber/Manage2Soar/wiki/Home/Getting-Started)](Getting-Started) — Learn how to access and navigate the platform.
-- [[Member Guide](https://github.com/pietbarber/Manage2Soar/wiki/Home/Member-Guide)](Member-Guide) — Using Manage2Soar as a club member.
-- [[Club Operations](https://github.com/pietbarber/Manage2Soar/wiki/Home/Club-Operations)](Club-Operations) — Managing a day of soaring operations.
-- [[Club Administration](https://github.com/pietbarber/Manage2Soar/wiki/Home/Club-Administration)](Club-Administration) — Managing the business of running a soaring club.
-- [[System Administration](https://github.com/pietbarber/Manage2Soar/wiki/Home/System-Administration)](System-Administration) — Installing, configuring, and maintaining Manage2Soar.
-- [[Developer Guide](https://github.com/pietbarber/Manage2Soar/wiki/Home/Developer-Guide)](Developer-Guide) — Contributing to the Manage2Soar project.
-- [[Demonstration Workbook](https://github.com/pietbarber/Manage2Soar/wiki/Home/Demonstration-Workbook)](Demonstration-Workbook) — Explore the platform through hands-on exercises.
+- [[Getting Started](https://github.com/pietbarber/Manage2Soar/wiki/Home/GettingStarted)] — Learn how to access and navigate the platform.
+- [[Member Guide](https://github.com/pietbarber/Manage2Soar/wiki/Home/MemberGuide)] — Using Manage2Soar as a club member.
+- [[Club Operations](https://github.com/pietbarber/Manage2Soar/wiki/Home/Club-Operations)] — Managing a day of soaring operations.
+- [[Club Administration](https://github.com/pietbarber/Manage2Soar/wiki/Home/Club-Administration)] — Managing the business of running a soaring club.
+- [[System Administration](https://github.com/pietbarber/Manage2Soar/wiki/Home/System-Administration)] — Installing, configuring, and maintaining Manage2Soar.
+- [[Developer Guide](https://github.com/pietbarber/Manage2Soar/wiki/Home/Developer-Guide)] — Contributing to the Manage2Soar project.
+- [[Demonstration Workbook](https://github.com/pietbarber/Manage2Soar/wiki/Home/Demonstration-Workbook)] — Explore the platform through hands-on exercises.
 
 ## About This Documentation
 
