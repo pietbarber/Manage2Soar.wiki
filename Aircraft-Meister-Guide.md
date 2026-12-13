@@ -2,7 +2,7 @@
 
 Aircraft meisters play an important role in keeping the club's aircraft safe, airworthy, and available for flying operations. [Manage2Soar](https://github.com/pietbarber/Manage2Soar) provides tools to manage reported maintenance issues, track inspection deadlines, monitor towplane oil-change requirements, and maintain a history of reported discrepancies and their resolutions.
 
-This guide is intended for members designated as aircraft meisters. For instructions on submitting discrepancies, see [Reporting Maintenance Issues].
+This guide is intended for members designated as aircraft meisters. For instructions on submitting discrepancies, see [[Reporting Maintenance Issues]].
 
 > [!IMPORTANT]
 > **Authority & Airworthiness Limits:** Being designated as an aircraft meister in Manage2Soar does not confer additional privileges under aviation regulations, nor does Manage2Soar replace official aircraft maintenance records, airworthiness directives, manufacturer instructions, or required return-to-service approvals.
@@ -79,7 +79,7 @@ Permissions are scoped to **individual aircraft** assigned to you (unless you ho
 
 ## Related Documentation
 
-* [Aircraft and Equipment Maintenance]
-* [Reporting Maintenance Issues]
-* [Aircraft Status and Maintenance History]
-* [Club Operations]
+* [[Aircraft and Equipment Maintenance]]
+* [[Reporting Maintenance Issues]]
+* [[Aircraft Status and Maintenance History]]
+* [[Club Operations]]
