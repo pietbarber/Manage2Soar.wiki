@@ -1,194 +1,126 @@
 # Duty Swaps and Coverage
 
-Soaring clubs depend on their members to fulfill scheduled duty assignments. Occasionally, personal commitments, illness, or other circumstances prevent a member from performing an assigned duty.
+Soaring clubs depend on their members to fulfill scheduled duty assignments. Occasionally, personal commitments, illness, or other circumstances prevent a member from performing an assigned duty. **Manage2Soar** provides a duty swap system that allows members to arrange coverage or exchange assignments without requiring the rostermeister to coordinate every change manually.
 
-Manage2Soar provides a duty swap system that allows members to arrange coverage or exchange assignments without requiring the rostermeister to coordinate every change manually.
+> [!IMPORTANT]
+> **Responsibility Until Confirmed:** Submitting a swap request does **not** immediately remove your assignment from the duty roster. You remain responsible for your scheduled duty until coverage or an exchange is confirmed.
+
+---
 
 ## Understanding Duty Swaps
 
-There are three common ways to arrange coverage:
+There are three ways to arrange or offer help with duty coverage:
+* **General Request (Broadcast):** Ask all eligible members who can perform that duty role for assistance.
+* **Direct Request:** Ask a specific qualified member first.
+* **Cover Without a Trade:** Volunteer to take on another member's duty without expecting anything in return.
 
-- **General Request (Broadcast):** Ask all eligible members for assistance.
-- **Direct Request:** Ask a specific member to help.
-- **Cover Without a Trade:** Volunteer to perform another member's duty without expecting anything in return.
+```mermaid
+flowchart TD
+    A[Need Coverage or Want to Help] --> B{Requesting or Offering?}
+    B -- Requesting --> C[Choose Direct or General Request]
+    C --> D{Recipient Responds?}
+    D -- Covers Without Trade --> E[Roster Updates Automatically]
+    D -- Proposes Swap Date --> F{Requester Accepts?}
+    F -- Yes --> E
+    F -- No / Declined --> G[Request Stays Open or Broadcasts]
+    B -- Offering to Cover --> H[Submit Offer on Open Request]
+    H --> E
+```
 
-A duty swap request does not immediately remove your assignment from the duty roster. You remain responsible for your assigned duty until coverage has been confirmed.
+---
 
-## Creating a General Swap Request
+## Requesting Coverage or a Swap
 
-### Scenario
+### Creating a General Swap Request
+Use a general request when you need help from any eligible member—for example, when Bob Anderson is scheduled as duty officer next Saturday, has a family commitment, and needs another qualified duty officer to step in:
 
-Bob Anderson is scheduled to be the duty officer next Saturday. A family commitment prevents him from attending, and he needs another duty officer to take his place.
-
-1. Navigate to the Duty Roster calendar.
+1. Navigate to the **Duty Roster** calendar.
 2. Locate your scheduled duty assignment.
 3. Select the option to request a duty swap.
-4. Choose a general request.
-5. Provide any relevant explanation.
+4. Choose a **general request**.
+5. Add any helpful context or explanation.
 6. Submit the request.
 
-Manage2Soar sends an email notification to eligible members who can perform the requested duty.
+Manage2Soar notifies eligible members who can perform the duty, and they can respond by offering to cover the shift or proposing a date exchange.
 
-Members can respond by offering to cover the assignment or proposing an exchange of duty dates.
+### Creating a Direct Swap Request
+Use a direct request when you want to ask a specific qualified member first—for example, when Bob knows Mike Cooper is also a qualified duty officer and wants to ask him before notifying everyone else:
 
-## Creating a Direct Swap Request
+1. Follow the steps to create a swap request, but choose a **direct request** and select the specific member.
+2. Manage2Soar notifies only that member initially.
+3. The recipient can **offer to cover your duty**, **propose an exchange of duty dates**, or **decline**.
 
-### Scenario
+If the recipient declines—or if you decide not to wait—you can convert a direct request into a general broadcast to notify other eligible members.
 
-Bob knows that Mike Cooper is also a qualified duty officer. Rather than emailing every duty officer in the club, Bob would like to ask Mike first.
+---
 
-Follow the same process for creating a swap request, but choose a direct request and select the member you would like to ask.
+## Covering Duties & Proposing Exchanges
 
-Initially, the request notification is sent only to that member.
+### Offering to Cover Without a Trade
+When someone is available and wants to help without asking for a date in return—such as Mike being free next Saturday and happy to cover Bob's duty—they can step right in:
 
-The recipient can:
-
-- Offer to cover your duty.
-- Propose an exchange of duty dates.
-- Decline your request.
-
-If the recipient declines, Manage2Soar automatically converts the request into a general broadcast and notifies other eligible members.
-
-You can also convert your own direct request into a general request without waiting for the recipient to respond.
-
-## Offering to Cover a Duty
-
-### Scenario
-
-Mike receives Bob's request for coverage. Mike is available that Saturday and is happy to help without asking Bob to perform another duty in exchange.
-
-1. Open the request from the notification email or the Open Swap Requests page.
+1. Open the swap request from the notification email or the **Open Swap Requests** page.
 2. Choose to cover the duty without requesting an exchange.
-3. Submit your offer.
+3. Submit the offer.
 
-Manage2Soar automatically accepts the coverage offer and updates the duty roster.
+Manage2Soar automatically accepts a straight coverage offer, updates the duty roster, and sends confirmation to both members (no separate approval step needed).
 
-Bob does not need to acknowledge or approve the offer. Both members receive confirmation of the change.
+> [!TIP]
+> **Only Volunteer When Ready:** Only offer to cover a duty if you are genuinely available and prepared to fulfill that assignment.
 
-Only volunteer to cover a duty if you are prepared to fulfill that assignment.
+### Offering to Exchange Duty Dates
+When a helper can cover a date but prefers to trade assignments—such as Mike being able to cover next Saturday if Bob takes a duty later in the month—they can propose a swap:
 
-## Offering to Exchange Duty Dates
-
-### Scenario
-
-Mike is available to cover Bob's duty next Saturday, but Mike has his own duty assignment later in the month. Mike would prefer to exchange assignments.
-
-1. Open Bob's swap request.
+1. Open the member's swap request.
 2. Choose to propose a duty swap.
 3. Select the proposed exchange date.
 4. Submit the offer.
 
-Bob receives an email notification describing Mike's proposed exchange.
+The requester receives an email with the proposed exchange and can accept or decline. Accepting updates both assignments automatically and sends confirmations to both members; declining leaves the original request open for other helpers.
 
-Bob can review the offer and either accept or decline it.
+> [!NOTE]
+> **Blackout Date Warnings:** When reviewing a proposed exchange, Manage2Soar warns you if the proposed date conflicts with one of your recorded blackout dates. That warning is advisory—you can still accept the exchange if your availability has changed.
 
-If Bob accepts, Manage2Soar updates both duty assignments automatically and sends confirmation emails to both members.
+---
 
-If Bob declines, the original request remains open so that other members can offer assistance.
+## Managing Requests, Open Shifts & Alerts
 
-## Blackout Date Conflicts
+| Page / Feature | What You Can Do |
+| :--- | :--- |
+| **My Swap Requests** | View active requests, review incoming offers, accept or decline proposed exchanges, cancel requests no longer needed, and check recent history. Accepting one offer automatically closes the request and declines other pending offers. |
+| **Open Swap Requests** | Browse eligible open swap requests plus volunteer opportunities, including unfilled duty assignments and extra support during busy flight days—no need to wait for a personal ask. |
+| **Cancelling & Withdrawing** | Cancel an open swap request (notifying recipients and declining pending offers) or withdraw an unaccepted swap offer. Once a swap is confirmed and the roster updates, arrange a new swap or contact the rostermeister for further changes. |
+| **Notifications & Reminders** | Receive emails for new requests, proposed exchanges, confirmations, declines, cancellations, and expirations, plus automatic reminders at **14, 7, 3, and 1 day(s)** before duty and calendar attachments on confirmed assignments. |
 
-When reviewing a proposed exchange, Manage2Soar checks whether the proposed duty date conflicts with one of your recorded blackout dates.
-
-If a conflict exists, the system displays a warning.
-
-This warning is advisory. You may still accept the exchange if your circumstances have changed and you are available on the proposed date.
-
-## Reviewing Your Swap Requests
-
-The My Swap Requests page allows you to review requests you have created.
-
-Use this page to:
-
-- Review outstanding requests.
-- Review offers from other members.
-- Accept or decline proposed exchanges.
-- Cancel requests that are no longer necessary.
-- Review recently resolved requests.
-
-If several members offer assistance, accepting one offer automatically closes the request and declines the remaining pending offers.
-
-## Finding Opportunities to Help
-
-The Open Swap Requests page displays outstanding requests that you are eligible to fulfill.
-
-The page also provides volunteer opportunities, including unfilled duty assignments and opportunities to provide additional support during busy operations.
-
-You do not need to wait for someone to contact you personally before volunteering to help.
-
-## Cancelling a Request or Withdrawing an Offer
-
-If your circumstances change, you can cancel an open swap request.
-
-Members who were notified about the request are notified of its cancellation. Any outstanding offers are declined.
-
-If you have offered to exchange duties but the requester has not yet accepted your offer, you can withdraw it.
-
-Once an offer has been accepted and the duty roster has been updated, the new assignments are in effect. If another change is necessary, arrange a new swap or contact your rostermeister.
-
-## Email Notifications and Reminders
-
-Manage2Soar provides email notifications throughout the duty swap process.
-
-Notifications include:
-
-- New requests for coverage.
-- Proposed exchanges.
-- Confirmed coverage and exchanges.
-- Declined offers.
-- Cancelled requests.
-- Expired requests.
-
-Outstanding requests are eligible for automatic reminder emails at the following intervals:
-
-- 14 days before the duty.
-- 7 days before the duty.
-- 3 days before the duty.
-- 1 day before the duty.
-
-Confirmation emails also include calendar attachments for newly assigned duties, allowing you to add the assignment to your personal calendar.
+---
 
 ## Troubleshooting
 
 ### Why can't I request a swap?
-
-Duty swap requests are available for scheduled duty assignments.
-
-You may not see the option, or the system may reject your request, if:
-
-- You are not assigned to the duty.
-- The duty date has already passed.
-- Your club does not schedule that particular duty role in advance.
-- You already have an open request for the assignment.
+Swap requests apply to scheduled duty assignments. You may not see the option—or the system may reject the request—if:
+* You are not assigned to that duty.
+* The duty date has already passed.
+* Your club does not schedule that duty role in advance.
+* You already have an open request for that assignment.
 
 ### Why can't I see another member's request?
-
-The Open Swap Requests page displays requests for roles you are qualified to perform.
-
-Direct requests are initially listed only for their intended recipient.
-
-Requests that have already been fulfilled, cancelled, or expired are no longer available for offers.
+* **Open Swap Requests** only shows requests for duty roles you are qualified to perform.
+* Direct requests initially appear only for the targeted recipient.
+* Fulfilled, cancelled, or expired requests are no longer open for offers.
 
 ### Nobody has offered to cover my duty. What should I do?
+Contact your rostermeister or the appropriate club officer promptly. Submitting a swap request does not relieve you of your duty assignment—never assume coverage exists until a swap or coverage is confirmed.
 
-Contact your rostermeister or the appropriate club officer.
+> [!WARNING]
+> **No Unconfirmed Assumptions:** A pending swap request is not a hall pass. If no one steps up, coordinate with your rostermeister or club leadership early so flight operations aren't left short-handed.
 
-Submitting a swap request does not relieve you of your duty assignment. Do not assume that someone else will cover your duty simply because a request has been submitted.
+---
 
-## Summary
+## Summary & Related Documentation
 
-The duty swap system allows members to coordinate changes to the duty roster while keeping assignments accurate and reducing the administrative workload of the rostermeister.
+Keep swaps smooth and rosters reliable by requesting coverage early, keeping blackout dates current, pitching in when you can, double-checking your schedule after a confirmed swap, and keeping your personal calendar up to date.
 
-Remember:
-
-- Request coverage as early as possible.
-- Keep your blackout dates current.
-- Volunteer when you can help another member.
-- Verify your updated assignments after a confirmed swap.
-- Keep your personal calendar up to date.
-
-## Related Documentation
-
-- [Member Guide](Member-Guide)
-- [Club Operations](Club-Operations)
-- [Club Administration](Club-Administration)
+* [[Member Guide]]
+* [[Club Operations]]
+* [[Club Administration]]
+* [[Duty Roster Management]]
