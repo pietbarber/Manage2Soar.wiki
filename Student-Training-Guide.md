@@ -1,5 +1,3 @@
-# Student Training Guide
-
 ← [[Flight Training and Instruction]]
 
 **Manage2Soar** helps you and your instructors keep track of your flight and ground training. Your training record brings together lesson progress and instructor feedback so you can prepare for your next lesson and understand what to work on.
