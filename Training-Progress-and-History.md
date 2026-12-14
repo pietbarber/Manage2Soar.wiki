@@ -93,6 +93,10 @@ The **Flying Summary** table organizes flights by glider. It separates **Solo Fl
 
 Use this summary to review the flying recorded in the system. It serves a different purpose from the lesson assessments: flight totals describe activity, while assessments and feedback describe training progress.
 
+> **Attached Reference Screenshot:** Flying Summary and Remaining Syllabus Items.
+>
+> <img width="1135" height="365" alt="Flying Summary and remaining syllabus items" src="https://github.com/user-attachments/assets/bad5d092-e4f7-471e-8305-333d7afd875c" />
+
 ### Remaining Syllabus Items
 
 When shown, the progress message lists lesson codes still needing the relevant scores:
