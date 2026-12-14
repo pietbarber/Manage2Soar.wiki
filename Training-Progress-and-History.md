@@ -120,6 +120,11 @@ Ground instruction is also part of your training history and does not require an
 
 Before your next lesson, review the most recent feedback and any subjects identified for further work. The narrative often explains details that a score alone cannot convey.
 
+> **Attached Reference Screenshot:** Example Training Session
+>
+> <img width="80%"  alt="Single Flight Training Session" src="https://github.com/user-attachments/assets/4464d954-1fc7-41c8-b84e-7a2a242e565a" />
+
+
 ## Missing or Incorrect Information
 
 If an instruction report is missing, or an assessment or comment needs clarification, contact the instructor who provided the training. Identify the session date and the item you want reviewed.
