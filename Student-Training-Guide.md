@@ -18,6 +18,11 @@ Sign in to your club's Manage2Soar site to view your personal training record. F
 >
 > <img width="40%" alt="View My Instruction Record" src="https://github.com/user-attachments/assets/9fd7d77b-4679-4268-b37d-f2c58fec3e27" />
 
+Alternatively, you can view your user profile (in the drawer described above). Scroll down slightly. Below your personal information, you will find the links to your Training Grid and your Instruction Record
+
+> **Attached Reference Screenshot:** Instruction record via member profile
+>
+> <img width="40%" alt="Instruction Record via member profile" src="https://github.com/user-attachments/assets/aecbd237-fdb3-4630-8548-b42c320589f8" />
 
 ---
 
