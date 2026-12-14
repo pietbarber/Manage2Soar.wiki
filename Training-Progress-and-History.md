@@ -73,6 +73,12 @@ A progress percentage does not itself authorize solo flight or establish practic
 >
 > <img width="80%" alt="Progress Bars Through Training" src="https://github.com/user-attachments/assets/45f5518d-b58e-4b99-84b4-df796259f828" />
 
+The bar charts represent the pilot's training progress, based on the training syllabus.  The black columns represent a percentage of the pilot's training, as compared with all of the items required by 14 CFR 61.87, as defined in this club's training syllabus.  100% means the student is has completed and has a training entry for every item required by the club's training syllabus.  A cyan-colored column indicates the day the pilot had their first solo with this club. 
+
+The green columns represent training that was in preparation for the practical test. 
+Each column on this chart is clickable, taking you to the training session associated with that date.  Hovering over each column in the bar chart shows the relative percentage and the date of the training. 
+
+
 ### Badges and Qualifications
 
 The record can display **Badges** and **Qualifications**. These provide additional context about recorded achievements and qualifications, separate from individual lesson scores.
