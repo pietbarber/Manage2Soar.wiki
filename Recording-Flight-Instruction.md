@@ -52,8 +52,10 @@ A thorough narrative might cover:
 * How performance changed across multiple flights
 * Recommended study and priorities for the next lesson
 
-<img width="80%"  alt="Screenshot 2026-12-13 232718" src="https://github.com/user-attachments/assets/62054b7f-b520-48bc-bbf4-2a18bf744bc2" />
 
+> **Attached Reference Screenshot:** Example Instruction Report (Essay section)
+>
+> <img width="80%" alt="Screenshot 2026-12-13 232718" src="https://github.com/user-attachments/assets/62054b7f-b520-48bc-bbf4-2a18bf744bc2" />
 
 ---
 
