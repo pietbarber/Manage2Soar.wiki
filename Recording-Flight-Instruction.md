@@ -1,5 +1,3 @@
-# Recording Flight Instruction
-
 ← [[Flight Training and Instruction]]
 
 An instruction report records what you covered with a student, how the student performed, and what should come next. It helps the student review the session and gives other instructors useful context for future training.
