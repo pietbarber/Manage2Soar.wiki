@@ -117,6 +117,3 @@ Before clicking **Save Complete Session**, verify:
 * [[Recording Ground Instruction]]
 * [[Training Progress and History]]
 * [[Solo and Checkride Readiness]]
-
-> [!NOTE]
-> **Draft Editorial Note:** Workflow and scoring behavior reflect the application owner's walkthrough, with headings, section labels, qualification fields, and save-button labels checked against reference screenshots. Before publishing, verify score-menu option labels, notification link layout, Simulator checkbox behavior, the separate **Add Qualification Only** workflow, and how sessions older than the 30-day pending list are accessed; publication screenshots will be added separately and links to planned companion pages are placeholders until created.
