@@ -137,7 +137,7 @@ Ground instruction is also part of your training history and does not require an
 
 Before your next lesson, review the most recent feedback and any subjects identified for further work. The narrative often explains details that a score alone cannot convey.
 
-A copy of each instruction report is mailed to all of the club's flight instructors, and also mailed to the pilot who received the instruction. 
+A copy of each instruction report is e-mailed to all of the club's flight instructors, and also e-mailed to the pilot who received the instruction. 
 
 ## Missing or Incorrect Information
 
