@@ -3,7 +3,7 @@
 Your club's training syllabus describes the subjects and skills covered by its training program, and the associated lesson plans provide guidance for individual lessons. Students and instructors use these materials together to prepare for instruction and discuss what comes next.
 
 > [!IMPORTANT]
-> **Club Customization & Local Adaptation:** When a club's [Manage2Soar](https://github.com/pietbarber/Manage2Soar) site is initially set up, the club chooses between two starting options—the **[Skyline Soaring Club Syllabus](https://skylinesoaring.org/TRAINING/Syllabus/)** or a syllabus based on the **[Russell Holtz glider training books](https://www.gliderbooks.com/#!/Flight-Training-Manual-for-Gliders/p/129741364)**—and authorized instructors can adapt them for local needs. Students do not need to pick between starting options themselves, and what you see reflects your club's program rather than necessarily matching the original starting material or another club's version.
+> **Club Customization & Local Adaptation:** When a club's [Manage2Soar](https://github.com/pietbarber/Manage2Soar) site is initially set up, the club chooses between two starting options—the **[Skyline Soaring Club Syllabus](https://skylinesoaring.org/TRAINING/Syllabus/)** or a syllabus based on the **[Russell Holtz glider training books](https://www.gliderbooks.com/#!/Flight-Training-Manual-for-Gliders/p/129741364)**. Authorized instructors can adapt the default training syllabuses for local needs. Students do not need to pick between starting options themselves, and what you see reflects your club's program rather than necessarily matching the original starting material or another club's version.
 
 ---
 
