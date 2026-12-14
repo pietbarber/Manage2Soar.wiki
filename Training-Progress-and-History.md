@@ -27,6 +27,11 @@ You can also move between the two views using **View Training Grid** on the inst
 
 The page heading is **Training Progress for [member name]**. Lessons appear in rows, grouped into syllabus sections. Dated training-session columns run across the page, with recorded scores at the intersections of lessons and sessions.
 
+
+> **Attached Reference Screenshot:** Example Training Grid
+>
+> <img width="80%" alt="Example Training Grid" src="https://github.com/user-attachments/assets/934f4246-702d-428d-8864-2d99cdd6a9c3" />
+
 Read across a lesson’s row to follow its assessment history. Read down a session’s column to see the assessments recorded for that session. Use the horizontal scrollbar to reach older or newer columns and the vertical scrollbar to browse the syllabus.
 
 Lesson codes and titles are displayed as links. Your club’s syllabus determines the lesson names and organization, so these may differ from another club’s examples.
