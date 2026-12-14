@@ -79,7 +79,7 @@ The record can display **Badges** and **Qualifications**. These provide addition
 
 > **Attached Reference Screenshot:** Badges and Qualifications
 >
-> <img width="80%" alt="Badges and Qualifications" src="https://github.com/user-attachments/assets/656e4e50-a056-4873-8063-3876b9631bb5" />
+> <img width="40%" alt="Badges and Qualifications" src="https://github.com/user-attachments/assets/656e4e50-a056-4873-8063-3876b9631bb5" />
 
 ### Flying Summary
 
