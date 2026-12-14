@@ -38,6 +38,11 @@ Depending on how your club maintains its material, a lesson plan may include:
 * References to assigned reading
 * Links to supporting resources
 
+> **Attached Reference Screenshot:** Sample Lesson Plan
+>
+> <img width="80%" alt="Sample Lesson Plan" src="https://github.com/user-attachments/assets/02386a57-5224-4422-9950-388a688b9988" />
+
+
 > [!TIP]
 > **Brief vs. Detailed Lesson Plans:** A short lesson plan isn't necessarily missing information—it may rely on accompanying books and in-person instruction. Conversely, a detailed lesson plan can support self-study, but you should still check with your instructor on anything that isn't clear.
 
