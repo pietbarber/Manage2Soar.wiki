@@ -113,9 +113,9 @@ Use these lists to identify subjects to discuss with your instructor. Completion
 
 Scroll down to the dated entries to review your training history. A flight instruction entry can include:
 
-- An unlabeled horizontal bar chart showing the solo and rating progress bars after this training record was updated.
-  - The top bar is for solo pre-requisites, 
-  - The second horizontal bar is for rating-ready pre-requisites. 
+- An unlabeled horizontal bar chart showing post-update progress:
+  - **Top bar:** Solo prerequisites
+  - **Second bar:** Rating-ready prerequisites
 - A **Flights** table showing glider, instructor, release altitude, and duration.
 - **Syllabus Items Covered**, grouped by assessment level.
 - An **Instructor Essay** describing the training, performance, and recommended next steps.
