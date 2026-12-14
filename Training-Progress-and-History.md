@@ -1,6 +1,6 @@
 # Training Progress and History
 
-[← Flight Training and Instruction](Flight-Training-and-Instruction)
+←  [[Flight Training and Instruction]]
 
 Manage2Soar provides two complementary views of your training: the **Training Grid** and the **Instruction Record**. Use the grid to compare lesson assessments across sessions. Use the instruction record to read instructor feedback and review the broader history of your training.
 
