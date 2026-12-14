@@ -1,5 +1,3 @@
-# Training Progress and History
-
 ←  [[Flight Training and Instruction]]
 
 Manage2Soar provides two complementary views of your training: the **Training Grid** and the **Instruction Record**. Use the grid to compare lesson assessments across sessions. Use the instruction record to read instructor feedback and review the broader history of your training.
@@ -139,6 +137,3 @@ If flight details appear incorrect, ask your club’s logsheet contact to review
 - [Recording Ground Instruction](Recording-Ground-Instruction)
 - [Solo and Checkride Readiness](Solo-and-Checkride-Readiness)
 
----
-
-*Draft editorial note: Navigation follows the application owner’s walkthrough, and visible labels and layouts were checked against supplied screenshots. Before publishing, confirm grid-header abbreviations and numeric badges, lesson-link destinations, chart calculation rules, and the presentation of ground instruction entries. These details are not inferred here. Live reference screenshots and personal details are not included; publication screenshots will be added separately.*
