@@ -38,7 +38,7 @@ Depending on how your club maintains its material, a lesson plan may include:
 * References to assigned reading
 * Links to supporting resources
 
-> **Attached Reference Screenshot:** Sample Lesson Plan [Link](https://skylinesoaring.org/TRAINING/Syllabus/1g/)
+> **Attached Reference Screenshot:** [Sample Lesson Plan](https://skylinesoaring.org/TRAINING/Syllabus/1g/)
 >
 > <img width="80%" alt="Sample Lesson Plan" src="https://github.com/user-attachments/assets/02386a57-5224-4422-9950-388a688b9988" />
 
