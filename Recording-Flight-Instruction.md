@@ -90,6 +90,11 @@ Select the **red exclamation mark** on an item that needs immediate attention du
 
 The **Student Qualifications** section shows **Current Qualifications**, including status and any displayed award or expiration dates. Under **Assign New Qualification**, choose the **Qualification**, check **Is qualified**, and fill in optional **Date Awarded**, **Expiration Date**, and **Notes** fields as appropriate (for example, authorizing solo flight in a specific aircraft).
 
+> **Attached Reference Screenshot:** Enter new qualifications, if applicable, or just submit the report
+>
+> <img width="80%" alt="Enter Qualifications" src="https://github.com/user-attachments/assets/1d8f03b5-3d7a-4a32-a6f4-6794d6806c19" />
+
+
 > [!WARNING]
 > **Only Record Awarded Qualifications:** Record qualifications that were actually awarded during the session—do not infer them solely from lesson scores, and use **Save Complete Session** (rather than **Add Qualification Only**) when saving the completed instruction report.
 
