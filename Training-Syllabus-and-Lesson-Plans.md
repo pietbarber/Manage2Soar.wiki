@@ -27,6 +27,16 @@ flowchart TD
 Reading a lesson plan helps you prepare ahead of time, while your instructor's recorded assessments and feedback show how your progress is tracking in that lesson.
 
 ---
+## Finding Your Way Around the Syllabus
+
+The syllabus lists lessons by training phase. Select a lesson title to open its lesson plan.
+
+Two expandable sections appear above the lesson list:
+
+- **Show the Introduction** — Read guidance about the training program and how students and instructors should use the syllabus.
+- **Show the Materials List** — Find books, references, and other preparation materials for different stages of training.
+
+Click or tap either heading to expand its contents. Click or tap it again to collapse the section.
 
 ## What a Lesson Plan May Contain
 
@@ -45,6 +55,21 @@ Depending on how your club maintains its material, a lesson plan may include:
 
 > [!TIP]
 > **Brief vs. Detailed Lesson Plans:** A short lesson plan isn't necessarily missing information—it may rely on accompanying books and in-person instruction. Conversely, a detailed lesson plan can support self-study, but you should still check with your instructor on anything that isn't clear.
+
+---
+## Using Printed Lesson Plans and QR Codes
+
+If you prefer a paper copy, you can print your club’s syllabus or individual lesson plans. Each lesson plan includes a QR code at the top that connects the printed material to its online version.
+
+To access links while using a printed lesson plan:
+
+1. Open your smartphone’s camera and point it at the QR code.
+2. Tap the link that appears to open the lesson plan on your phone.
+3. Follow the hyperlinks in the online lesson plan to access supporting references and other resources.
+
+The QR code opens the lesson plan itself, rather than an individual reference, so you can access all of that lesson’s links from one page.
+
+Printed copies reflect the material available when they were printed. Check the online version for updates.
 
 ---
 
@@ -66,6 +91,7 @@ Syllabus order does not always match flight order. A single flight can touch mul
 * Use the **syllabus** to see the big picture of your training program.
 * Use your **training record** (see [[Training Progress and History]]) to review past instruction and feedback.
 * Let your instructor help guide what comes next based on your progress and the day's training opportunities.
+
 
 ---
 
