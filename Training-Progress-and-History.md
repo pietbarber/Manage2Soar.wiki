@@ -68,6 +68,17 @@ These charts help you discuss your progress through the club’s syllabus with y
 
 A progress percentage does not itself authorize solo flight or establish practical-test eligibility. Use the charts alongside recent assessments, instructor feedback, and a discussion of the requirements for your next milestone.
 
+<details>
+<summary>📎 Attached Reference Screenshot (click to expand)</summary>
+
+> **Reference Screenshot:** Progress Bars Through Training
+>
+> <img width="80%" alt="Progress Bars Through Training" src="https://github.com/user-attachments/assets/45f5518d-b58e-4b99-84b4-df796259f828" />
+
+
+</details>
+
+
 ### Badges and Qualifications
 
 The record can display **Badges** and **Qualifications**. These provide additional context about recorded achievements and qualifications, separate from individual lesson scores.
