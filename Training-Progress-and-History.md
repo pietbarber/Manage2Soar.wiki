@@ -122,14 +122,19 @@ Scroll down to the dated entries to review your training history. A flight instr
 
 Several flights with the same student and instructor on the same day can share one instruction report. Read the essay for details about how performance developed across those flights.
 
-Ground instruction is also part of your training history and does not require an associated flight. Its session notes provide context for the subjects taught and assessed.
-
-Before your next lesson, review the most recent feedback and any subjects identified for further work. The narrative often explains details that a score alone cannot convey.
 
 > **Attached Reference Screenshot:** Example Training Session
 >
 > <img width="80%"  alt="Single Flight Training Session" src="https://github.com/user-attachments/assets/4464d954-1fc7-41c8-b84e-7a2a242e565a" />
 
+
+Ground instruction is also part of your training history and does not require an associated flight. Its session notes provide context for the subjects taught and assessed.
+
+Before your next lesson, review the most recent feedback and any subjects identified for further work. The narrative often explains details that a score alone cannot convey.
+
+> **Attached Reference Screenshot:** Example Ground Training Session
+>
+> <img width="80%" alt="Example Ground Training Session" src="https://github.com/user-attachments/assets/ecf32c76-07b7-4f68-aa92-9d1a050f4923" />
 
 ## Missing or Incorrect Information
 
