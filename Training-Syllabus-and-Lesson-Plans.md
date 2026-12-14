@@ -1,5 +1,3 @@
-# Training Syllabus and Lesson Plans
-
 ← [[Flight Training and Instruction]]
 
 Your club's training syllabus describes the subjects and skills covered by its training program, and the associated lesson plans provide guidance for individual lessons. Students and instructors use these materials together to prepare for instruction and discuss what comes next.
