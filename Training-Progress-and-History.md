@@ -77,6 +77,9 @@ A progress percentage does not itself authorize solo flight or establish practic
 
 The record can display **Badges** and **Qualifications**. These provide additional context about recorded achievements and qualifications, separate from individual lesson scores.
 
+> **Attached Reference Screenshot:** Badges and Qualifications 
+> <img width="80%"" alt="Screenshot 2026-12-14 115151" src="https://github.com/user-attachments/assets/656e4e50-a056-4873-8063-3876b9631bb5" />
+
 ### Flying Summary
 
 The **Flying Summary** table organizes flights by glider. It separates **Solo Flights**, flights **With Instructor**, and **Total Flights**. Each group includes the number of flights, accumulated time, and last-flight date.
