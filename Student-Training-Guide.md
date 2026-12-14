@@ -60,9 +60,10 @@ Once your instructor's report is available, review it while the lesson is still 
 
 <!-- EDITOR TODO: Replace the screenshot below with a completed instruction report showing lesson assessments and instructor comments. Use an example with a clear recommendation for the next lesson, and replace personal information. -->
 
-> **Attached Reference Screenshot:** Example Training Grid
+
+> **Attached Reference Screenshot:** Example Training Session
 >
-> <img width="80%" alt="Example Training Grid" src="https://github.com/user-attachments/assets/934f4246-702d-428d-8864-2d99cdd6a9c3" />
+> <img width="80%"  alt="Single Flight Training Session" src="https://github.com/user-attachments/assets/4464d954-1fc7-41c8-b84e-7a2a242e565a" />
 
 *Read the assessments and instructor comments together to identify what to review before your next lesson.*
 
@@ -84,8 +85,6 @@ Both flight instruction and ground instruction contribute to your training histo
 * **Lessons or subjects covered**
 * **Recorded lesson assessments**
 * **Instructor comments and recommendations**
-
-<!-- EDITOR TODO: Use the screenshot below for a readable overview of the student's training grid. Replace personal information and update the caption and alt text if necessary. -->
 
 > **Attached Reference Screenshot:** Example Training Grid
 >
