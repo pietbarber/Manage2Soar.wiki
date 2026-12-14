@@ -113,7 +113,7 @@ Use these lists to identify subjects to discuss with your instructor. Completion
 
 Scroll down to the dated entries to review your training history. A flight instruction entry can include:
 
-- An unlabeled horizontal bar chart showing post-update progress:
+- An unlabeled horizontal bar chart showing your cumulative progress after this session:
   - **Top bar:** Solo prerequisites
   - **Second bar:** Rating-ready prerequisites
 - A **Flights** table showing glider, instructor, release altitude, and duration.
@@ -128,7 +128,7 @@ Several flights with the same student and instructor on the same day can share o
 > <img width="80%"  alt="Single Flight Training Session" src="https://github.com/user-attachments/assets/4464d954-1fc7-41c8-b84e-7a2a242e565a" />
 
 
-Ground instruction is also part of your training history and does not require an associated flight. Its session notes provide context for the subjects taught and assessed.
+Ground instruction is also part of your training history and does not require an associated flight. Its session notes provide context for the subjects taught and assessed.  For ground training sessions, flights have no entries. 
 
 
 > **Attached Reference Screenshot:** Example Ground Training Session
