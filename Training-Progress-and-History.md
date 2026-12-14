@@ -95,7 +95,7 @@ Use this summary to review the flying recorded in the system. It serves a differ
 
 > **Attached Reference Screenshot:** Flying Summary and Remaining Syllabus Items.
 >
-> <img width="1135" height="365" alt="Flying Summary and remaining syllabus items" src="https://github.com/user-attachments/assets/bad5d092-e4f7-471e-8305-333d7afd875c" />
+> <img width="80%" alt="Flying Summary and remaining syllabus items" src="https://github.com/user-attachments/assets/bad5d092-e4f7-471e-8305-333d7afd875c" />
 
 ### Remaining Syllabus Items
 
