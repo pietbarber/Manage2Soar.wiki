@@ -16,7 +16,7 @@ Sign in to your club's Manage2Soar site to view your personal training record. F
 
 > **Attached Reference Screenshot:** View My Instruction Record
 >
-> <img width="80%" alt="View My Instruction Record" src="https://github.com/user-attachments/assets/9fd7d77b-4679-4268-b37d-f2c58fec3e27" />
+> <img width="40%" alt="View My Instruction Record" src="https://github.com/user-attachments/assets/9fd7d77b-4679-4268-b37d-f2c58fec3e27" />
 
 
 ---
