@@ -130,11 +130,14 @@ Several flights with the same student and instructor on the same day can share o
 
 Ground instruction is also part of your training history and does not require an associated flight. Its session notes provide context for the subjects taught and assessed.
 
-Before your next lesson, review the most recent feedback and any subjects identified for further work. The narrative often explains details that a score alone cannot convey.
 
 > **Attached Reference Screenshot:** Example Ground Training Session
 >
 > <img width="80%" alt="Example Ground Training Session" src="https://github.com/user-attachments/assets/ecf32c76-07b7-4f68-aa92-9d1a050f4923" />
+
+Before your next lesson, review the most recent feedback and any subjects identified for further work. The narrative often explains details that a score alone cannot convey.
+
+A copy of each instruction report is mailed to all of the club's flight instructors, and also mailed to the pilot who received the instruction. 
 
 ## Missing or Incorrect Information
 
