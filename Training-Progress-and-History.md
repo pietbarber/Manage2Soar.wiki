@@ -125,9 +125,11 @@ Before your next lesson, review the most recent feedback and any subjects identi
 
 ## Missing or Incorrect Information
 
-If an instruction report is missing, or an assessment or comment needs clarification, contact the instructor who provided the training. Identify the session date and the item you want reviewed.
+If an instruction report is missing, or an assessment or comment needs clarification, contact the instructor who provided the training. Identify the session date and the item you want reviewed. Instructors are able to make modifications to your training record 30 days after the flight.  After that 30 day period, the training record will be locked, and the instructor will not be able to make any changes to your instruction record. 
 
-If flight details appear incorrect, ask your club’s logsheet contact to review the flight entry. For access problems, contact your club’s site administrator.
+If flight details appear incorrect, ask your club’s logsheet contact to review the flight entry.  The person who made the data entry should be able to modify the logsheet for up to seven days after the date of the flight.  If there are any changes that need to be made after that, they must be done by a site administrator. 
+
+For access problems, contact your club’s site administrator.
 
 ## Related Guides
 
