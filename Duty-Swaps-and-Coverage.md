@@ -1,5 +1,3 @@
-# Duty Swaps and Coverage
-
 Soaring clubs depend on their members to fulfill scheduled duty assignments. Occasionally, personal commitments, illness, or other circumstances prevent a member from performing an assigned duty. **Manage2Soar** provides a duty swap system that allows members to arrange coverage or exchange assignments without requiring the rostermeister to coordinate every change manually.
 
 > [!IMPORTANT]
