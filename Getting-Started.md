@@ -4,9 +4,9 @@ Welcome to Manage2Soar! This guide will help you get familiar with the platform 
 
 ## 1. Sign In
 
-Navigate to your club's Manage2Soar website and sign in using your Google account.
+Navigate to your club's Manage2Soar website and select **Login**. Sign in with your username and password, or select **Sign in with Google** if your club offers it.
 
-Your Google account must use an email address associated with your club membership record. If you are unable to sign in, contact your club's membership manager or webmaster.
+A Google account must use an email address associated with your club membership record. If you are unable to sign in, contact your club's membership manager or webmaster.
 
 ## 2. Review Your Member Profile
 

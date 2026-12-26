@@ -69,4 +69,4 @@ Rather than maintaining separate records for each activity, clubs can manage the
 
 The Manage2Soar demonstration environment provides an opportunity to explore these capabilities using a fictional soaring club.
 
-Continue with the [[Demonstration Workbook](https://github.com/pietbarber/Manage2Soar/wiki/Demonstration-Workbook)](Demonstration-Workbook) to experience the platform from the perspective of different club members and officers.
+Continue with the [[Demonstration Workbook]] to experience the platform from the perspective of different club members and officers.
