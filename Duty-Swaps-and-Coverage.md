@@ -106,6 +106,16 @@ Swap requests apply to scheduled duty assignments. You may not see the option—
 * Direct requests initially appear only for the targeted recipient.
 * Fulfilled, cancelled, or expired requests are no longer open for offers.
 
+### Why was my swap request cancelled when I didn't cancel it?
+If the duty day your request was for is removed from the roster—for example, operations are cancelled or the day is deleted—the request is cancelled automatically and any pending offers on it are declined. You and anyone with a pending offer receive an in-app notification; no separate email is sent. Republishing a roster that still includes the day leaves your request alone.
+
+### Why was my exchange offer closed automatically?
+An offer to exchange duty dates depends on the day you proposed in return. Manage2Soar closes the offer for you, and notifies both you and the requester in the app, if:
+* The day you proposed is removed from the roster while your offer is pending.
+* The requester accepts, but by then that day is gone or you are no longer scheduled for that duty on it (for example, the roster was changed).
+
+Nothing on the roster changes when this happens, and the request stays open. You can make a new offer on it—cover the duty outright, or propose a different day—from **Open Swap Requests**.
+
 ### Nobody has offered to cover my duty. What should I do?
 Contact your rostermeister or the appropriate club officer promptly. Submitting a swap request does not relieve you of your duty assignment—never assume coverage exists until a swap or coverage is confirmed.
 
